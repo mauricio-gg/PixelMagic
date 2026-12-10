@@ -848,7 +848,7 @@ pass `--root` a scratch folder.
 ## Working rules
 
 - Never commit to `main`. Work on a branch named `feature/…`, `fix/…`, `refactor/…` or `docs/…`.
-- Every pull request is reviewed by `code-guardian` before it merges — no exceptions for small changes.
+- Every pull request is reviewed by `code-studio:code-guardian` before it merges — no exceptions for small changes.
 - Commit messages explain *why*, not *what*.
 - Write docstrings on every module, class and function. Add comments wherever the logic needs explaining.
 - No dead code. Delete it rather than commenting it out.
